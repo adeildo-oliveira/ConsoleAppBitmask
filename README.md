@@ -20,7 +20,7 @@ Utilizamos o atributo `[Flags]` no `enum` para garantir legibilidade e suporte n
 
 ```csharp
 [Flags]
-public enum ProductAttributes : uint
+public enum ProductAttributes
 {
     None = 0,
     CorrelationId = 1,  // 0001
