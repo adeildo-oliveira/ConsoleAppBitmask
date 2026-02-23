@@ -1,0 +1,7 @@
+﻿services:
+  consoleappbitmask:
+    image: consoleappbitmask
+    build:
+      context: .
+      dockerfile: ConsoleAppBitmask/Dockerfile
+
